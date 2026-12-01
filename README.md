@@ -36,7 +36,7 @@ The project follows a layered data architecture that separates data ingestion, s
 **Data Source → Extraction → Bronze → Silver → Gold → Power BI**
 
 
-![E-Commerce Data Pipeline Architecture](images\pipeline.png)
+![E-Commerce Data Pipeline Architecture](./images/pipeline.png)
 
 ### Architecture Components
 
@@ -142,7 +142,7 @@ The database follows a dimensional modeling approach to support efficient analyt
 
 <!-- Insert your database ERD below -->
 
-![E-Commerce Database ERD](images\erd.png)
+![E-Commerce Database ERD](./images/erd.png)
 
 The Gold layer uses primary keys and foreign keys to establish relationships between fact and dimension tables.
 
@@ -158,7 +158,7 @@ The dashboards provide a high-level overview of e-commerce activity and support 
 
 <!-- Insert Executive Overview screenshot below -->
 
-![Executive Overview](images\overview.png)
+![Executive Overview](./images/overview.png)
 
 Provides a summary of key business performance indicators and overall e-commerce activity.
 
@@ -166,7 +166,7 @@ Provides a summary of key business performance indicators and overall e-commerce
 
 <!-- Insert Customer Analysis screenshot below -->
 
-![Customer Analysis](images\customer.png)
+![Customer Analysis](./images/customer.png)
 
 Explores customer distribution by state and geographic location.
 
@@ -174,7 +174,7 @@ Explores customer distribution by state and geographic location.
 
 <!-- Insert Product Analysis screenshot below -->
 
-![Product Analysis](images\product.png)
+![Product Analysis](./images/product.png)
 
 Examines product distribution, categories, brands, and product performance.
 
