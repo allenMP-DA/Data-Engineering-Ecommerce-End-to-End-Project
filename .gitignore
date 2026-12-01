@@ -1,0 +1,67 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+venv/
+.venv/
+env/
+ENV/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Airflow
+airflow/logs/
+airflow/logs/*
+airflow.cfg
+airflow.db
+webserver_config.py
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Docker and temporary files
+*.log
+tmp/
+temp/
+
+# IDE and editor
+.vscode/
+.idea/
+
+# Operating system
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Data files and exports
+*.parquet
+*.csv
+*.xlsx
+*.xls
+
+# Build files
+dist/
+build/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Node
+node_modules/
+
+# Airflow logs
+infra/logs/
+infra/airflow/logs/
